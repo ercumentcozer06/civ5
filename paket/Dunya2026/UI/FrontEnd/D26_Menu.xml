@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ana menudeki Dunya 2026 paneli ve ulke secme ekrani. Oyunun kendi cerceve, dugme ve yazi stilleri kullanilir. -->
+<Context ColorSet="Beige_Black_Alpha" Font="TwCenMT22" FontStyle="Shadow">
+  <Instance Name="UlkeSatiri">
+    <Button Anchor="L,T" Size="370,58" Color="255,255,255,0" ID="Dugme">
+      <ShowOnMouseOver>
+        <AlphaAnim Anchor="L,T" Size="370,58" Pause="0" Cycle="Bounce" Speed="1" AlphaStart="1.5" AlphaEnd="1"><Grid Size="370,60" Offset="0,-1" Padding="0,0" Style="Grid9FrameTurnsHL" /></AlphaAnim>
+      </ShowOnMouseOver>
+      <Grid Size="370,60" Offset="0,-1" Padding="0,0" Style="Grid9FrameTurnsHL" ID="Secili" Hidden="1" />
+      <Image Anchor="L,C" Offset="6,0" Size="45,45" Texture="D26_Bayrak45.dds" ID="Bayrak" />
+      <Label Anchor="L,T" Offset="60,9" Font="TwCenMT20" ID="Ad" />
+      <Label Anchor="L,T" Offset="60,32" Font="TwCenMT14" ColorSet="Beige_Black" ID="Alt" />
+      <Image Anchor="C,B" Offset="0,0" Texture="bar900x2.dds" Size="360.1" />
+    </Button>
+  </Instance>
+  <Instance Name="KartSatiri">
+    <Box Anchor="L,T" Size="478,26" Color="255,255,255,0" ID="Zemin">
+      <Label Anchor="L,C" Offset="8,0" Font="TwCenMT18" ID="Ad" />
+      <Box Anchor="L,C" Offset="190,0" Size="204,12" Color="0,0,0,160"><Box Anchor="L,C" Offset="2,0" Size="200,8" Color="200,170,100,230" ID="Cubuk" /></Box>
+      <Label Anchor="R,C" Offset="8,0" Font="TwCenMT18" ID="Deger" />
+    </Box>
+  </Instance>
+
+  <Container ID="Panel" Size="Full,Full">
+    <Grid Size="352,410" Anchor="L,C" Offset="40,16" Padding="0,0" Style="Grid9Detail140" ID="PanelCerceve">
+      <Label Anchor="C,T" Offset="0,34" Font="TwCenMT24" String="World 2026" />
+      <Image Anchor="C,T" Offset="0,62" Texture="bar300x2.dds" Size="300.1" />
+      <Image Anchor="C,T" Offset="0,74" Size="304,152" Texture="D26_Harita512x256.dds" StretchMode="Fill" />
+      <Label Anchor="C,T" Offset="0,234" WrapWidth="290" Font="TwCenMT16" ColorSet="Beige_Black" String="Real borders, armies and politics. December 2026." ID="PanelYazi" />
+      <Stack Anchor="C,T" Offset="0,268" StackGrowth="Bottom" Padding="0">
+        <GridButton Anchor="C,T" ID="TekDugme" Size="300,45" Style="ZoomButton" String="Single Player" />
+        <GridButton Anchor="C,T" ID="CokDugme" Size="300,45" Style="ZoomButton" String="Two Players" />
+      </Stack>
+    </Grid>
+  </Container>
+
+  <Container ID="Secim" Size="Full,Full" Hidden="1">
+    <Box Size="Full,Full" Color="0,0,0,210" ConsumeMouse="1" />
+    <Grid Size="960,690" Anchor="C,C" Offset="0,20" Padding="0,0" Style="Grid9DetailFive140">
+      <Box Style="MenuLeftSideTreatment"/><Box Style="MenuRightSideTreatment"/><Box Style="MenuTopTreatment"/><Box Style="MenuBottomTreatment"/>
+      <Label Style="MenuTitleCaption" String="Choose Your Country" ID="Baslik" />
+      <ScrollPanel Anchor="L,T" Offset="28,50" Size="380,560" Vertical="1" ID="ListePanel">
+        <ScrollBar Style="VertSlider" Length="524" Offset="0.18" Anchor="R,T" AnchorSide="O,I" />
+        <UpButton Offset="0.0" Style="ScrollBarUp" Anchor="R,T" AnchorSide="O,I" />
+        <DownButton Offset="0.1" Style="ScrollBarDown" Anchor="R,B" AnchorSide="O,I" />
+        <Stack Anchor="L,T" StackGrowth="Bottom" Padding="0" ID="Liste" />
+      </ScrollPanel>
+      <Container Anchor="L,T" Offset="446,50" Size="484,560">
+        <Image Anchor="L,T" Offset="0,0" Size="128,128" Texture="Assets/UI/Art/Icons/LeaderPortraits1024Frame.dds"><Image Anchor="C,C" Size="128,128" Texture="Assets/UI/Art/Icons/LeaderPortraits1024.dds" ID="Portre" /></Image>
+        <Image Anchor="L,T" Offset="404,4" Size="80,80" Texture="D26_Bayrak80.dds" ID="BuyukBayrak" />
+        <Label Anchor="L,T" Offset="138,10" Font="TwCenMT24" ID="UlkeAd" />
+        <Label Anchor="L,T" Offset="138,40" Font="TwCenMT18" ColorSet="Beige_Black" ID="LiderAd" />
+        <Label Anchor="L,T" Offset="138,64" WrapWidth="262" LeadingOffset="-4" Font="TwCenMT14" ColorSet="Beige_Black" ID="Yazi" />
+        <Image Anchor="L,T" Offset="0,138" Texture="bar900x2.dds" Size="484.1" />
+        <Image Anchor="L,T" Offset="2,148" Size="216,216" Texture="D26_Harita512.dds" StretchMode="Fill" ID="Harita" />
+        <Label Anchor="L,T" Offset="232,150" WrapWidth="250" LeadingOffset="-3" Font="TwCenMT16" ColorSet="Beige_Black" ID="Konum" />
+        <Image Anchor="L,T" Offset="0,374" Texture="bar900x2.dds" Size="484.1" />
+        <Stack Anchor="L,T" Offset="0,384" StackGrowth="Bottom" Padding="2" ID="Kart" />
+      </Container>
+      <Box Anchor="C,B" Offset="0,64" Size="900,1" Color="255,255,200,120" />
+      <GridButton Anchor="L,B" Style="SmallButton" Size="150,32" Offset="34,24" ID="GeriDugme"><Label Anchor="C,C" String="Back" Font="TwCenMT18" /></GridButton>
+      <GridButton Anchor="C,B" Style="SmallButton" Size="230,32" Offset="0,24" ID="ZorlukDugme"><Label Anchor="C,C" String="Difficulty" Font="TwCenMT18" ID="ZorlukYazi" /></GridButton>
+      <GridButton Anchor="R,B" Style="SmallButton" Size="170,32" Offset="34,24" ID="BaslaDugme"><Label Anchor="C,C" String="Begin" Font="TwCenMT18" ID="BaslaYazi" /></GridButton>
+      <GridButton Anchor="R,B" Style="SmallButton" Size="170,32" Offset="212,24" ID="YerelDugme" Hidden="1"><Label Anchor="C,C" String="Host on LAN" Font="TwCenMT18" /></GridButton>
+    </Grid>
+  </Container>
+</Context>

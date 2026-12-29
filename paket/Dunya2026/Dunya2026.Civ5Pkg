@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Civ5Package>
+  <GUID>{D26A7C14-5E0B-4B7E-9A63-2F1C8E4D2026}</GUID>
+  <Version>1</Version>
+  <Priority>400</Priority>
+  <PTags>
+    <Tag>Version</Tag>
+  </PTags>
+  <Name>
+    <Value language="en_US">Dunya 2026</Value>
+  </Name>
+  <Description>
+    <Value language="en_US">Dunya 2026</Value>
+  </Description>
+  <UISkin name="Expansion2Primary" set="Expansion2" platform="Common">
+    <Skin>
+      <Directory>Veri</Directory>
+      <Directory>Art</Directory>
+      <Directory>UI/FrontEnd</Directory>
+    </Skin>
+    <GameplaySkin>
+      <Directory>Veri</Directory>
+      <Directory>Art</Directory>
+      <Directory>UI/InGame</Directory>
+    </GameplaySkin>
+  </UISkin>
+  <Gameplay>
+    <MapDirectory>Maps</MapDirectory>
+  </Gameplay>
+</Civ5Package>

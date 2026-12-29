@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Paketin oyun verisi yukleyip yukleyemedigini olcen zararsiz satir. -->
+<GameData>
+  <Defines>
+    <Row Name="D26_SONDA">
+      <Value>2026</Value>
+    </Row>
+  </Defines>
+</GameData>

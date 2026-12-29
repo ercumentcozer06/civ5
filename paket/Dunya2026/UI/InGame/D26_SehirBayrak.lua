@@ -1,0 +1,2 @@
+-- harita/yaz.py uretir; elle degistirme.
+D26_SehirBayrak = {["Riga"]=41,["Tallinn"]=42,["Helsinki"]=43,["Oulu"]=43,["Rovaniemi"]=43,["Reykjavik"]=44,["Bratislava"]=45,["Budapest"]=46,["Chisinau"]=47,["Podgorica"]=48,["Sarajevo"]=49,["Tirana"]=50,["Pristina"]=51,["Skopje"]=52,["Guatemala City"]=53,["Managua"]=54,["Santo Domingo"]=55,["Gwadar"]=56,["Bamako"]=57,["Ouagadougou"]=58,["Niamey"]=59,["N'Djamena"]=60,["Dakar"]=61,["Nouakchott"]=62,["Asmara"]=63,["Djibouti"]=64};

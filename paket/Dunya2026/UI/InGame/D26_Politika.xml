@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Yerlesim: ulke secme ekraniyla ayni duzen (solda liste, sagda ayrinti). Cerceve, dugme ve yazi stilleri oyunun kendisinden. -->
+<Context ColorSet="Beige_Black_Alpha" Font="TwCenMT18" FontStyle="Shadow">
+
+  <Instance Name="Satir">
+    <Button Anchor="L,T" Size="300,50" Color="255,255,255,0" ID="Kok">
+      <ShowOnMouseOver>
+        <AlphaAnim Anchor="L,T" Size="300,50" Pause="0" Cycle="Bounce" Speed="1" AlphaStart="1.5" AlphaEnd="1"><Grid Size="300,52" Offset="0,-1" Padding="0,0" Style="Grid9FrameTurnsHL" /></AlphaAnim>
+      </ShowOnMouseOver>
+      <Grid Size="300,52" Offset="0,-1" Padding="0,0" Style="Grid9FrameTurnsHL" ID="Secili" Hidden="1" />
+      <Image Anchor="L,C" Offset="6,0" Size="32,32" Texture="D26_Bayrak32.dds" ID="Bayrak" />
+      <Label Anchor="L,T" Offset="46,7" Font="TwCenMT18" ID="Ulke" />
+      <Label Anchor="L,T" Offset="46,28" Font="TwCenMT14" ColorSet="Beige_Black" ID="Alt" />
+      <Label Anchor="R,C" Offset="10,0" Font="TwCenMT14" ColorSet="Beige_Black" ID="Ag" />
+      <Image Anchor="C,B" Offset="0,0" Texture="bar900x2.dds" Size="292.1" />
+    </Button>
+  </Instance>
+
+  <Instance Name="Akis">
+    <Button Anchor="L,T" Size="516,26" Color="255,255,255,0" ID="Kok">
+      <ShowOnMouseOver>
+        <AlphaAnim Anchor="L,T" Size="516,26" Pause="0" Cycle="Bounce" Speed="1" AlphaStart="1.5" AlphaEnd="1"><Grid Size="516,28" Offset="0,-1" Padding="0,0" Style="Grid9FrameTurnsHL" /></AlphaAnim>
+      </ShowOnMouseOver>
+      <Label Anchor="L,C" Offset="6,0" Font="TwCenMT16" ID="Mal" />
+      <Label Anchor="L,C" Offset="248,0" Font="TwCenMT14" ColorSet="Beige_Black" ID="Guzergah" />
+      <Label Anchor="R,C" Offset="74,0" Font="TwCenMT16" ID="Deger" />
+      <Label Anchor="R,C" Offset="10,0" Font="TwCenMT16" ID="Durum" />
+      <Image Anchor="C,B" Offset="0,0" Texture="bar900x2.dds" Size="510.1" />
+    </Button>
+  </Instance>
+
+  <Box Style="BGBlock_ClearTopBar" ID="BGBlock"/>
+
+  <Grid Size="940,716" Anchor="C,C" Offset="0,20" Padding="0,0" Style="Grid9DetailFive140" ConsumeMouse="1" ID="Pencere">
+    <Box Style="MenuLeftSideTreatment"/><Box Style="MenuRightSideTreatment"/><Box Style="MenuTopTreatment"/><Box Style="MenuBottomTreatment"/>
+    <Label Style="MenuTitleCaption" ID="Baslik"/>
+
+    <ScrollPanel Anchor="L,T" Offset="28,50" Size="306,570" Vertical="1" ID="Kaydirma">
+      <ScrollBar Style="VertSlider" Length="534" Offset="0.18" Anchor="R,T" AnchorSide="O,I" />
+      <UpButton Offset="0.0" Style="ScrollBarUp" Anchor="R,T" AnchorSide="O,I" />
+      <DownButton Offset="0.1" Style="ScrollBarDown" Anchor="R,B" AnchorSide="O,I" />
+      <Stack Anchor="L,T" StackGrowth="Bottom" Padding="0" ID="SatirYigini" />
+    </ScrollPanel>
+
+    <Container Anchor="L,T" Offset="372,50" Size="540,570" ID="SayfaSiyaset">
+      <Image Anchor="L,T" Offset="0,0" Size="80,80" Texture="D26_Bayrak80.dds" ID="BuyukBayrak" />
+      <Label Anchor="L,T" Offset="94,2" Font="TwCenMT24" ID="UlkeAd" />
+      <Label Anchor="L,T" Offset="94,32" Font="TwCenMT16" ColorSet="Beige_Black" ID="Iktidar" />
+      <Label Anchor="L,T" Offset="94,54" WrapWidth="440" Font="TwCenMT16" ColorSet="Beige_Black" ID="SecimYazi" />
+      <Image Anchor="L,T" Offset="0,88" Texture="bar900x2.dds" Size="540.1" />
+
+      <Label Anchor="L,T" Offset="6,98" ID="Ad1" /><Label Anchor="L,T" Offset="6,124" ID="Ad2" /><Label Anchor="L,T" Offset="6,150" ID="Ad3" /><Label Anchor="L,T" Offset="6,176" ID="Ad4" /><Label Anchor="L,T" Offset="6,202" ID="Ad5" />
+      <Box Anchor="L,T" Offset="170,102" Size="284,12" Color="0,0,0,160"><Box Anchor="L,C" Offset="2,0" Size="280,8" Color="200,170,100,230" ID="Cubuk1" /></Box>
+      <Box Anchor="L,T" Offset="170,128" Size="284,12" Color="0,0,0,160"><Box Anchor="L,C" Offset="2,0" Size="280,8" Color="200,170,100,230" ID="Cubuk2" /></Box>
+      <Box Anchor="L,T" Offset="170,154" Size="284,12" Color="0,0,0,160"><Box Anchor="L,C" Offset="2,0" Size="280,8" Color="200,170,100,230" ID="Cubuk3" /></Box>
+      <Box Anchor="L,T" Offset="170,180" Size="284,12" Color="0,0,0,160"><Box Anchor="L,C" Offset="2,0" Size="280,8" Color="200,170,100,230" ID="Cubuk4" /></Box>
+      <Box Anchor="L,T" Offset="170,206" Size="284,12" Color="0,0,0,160"><Box Anchor="L,C" Offset="2,0" Size="280,8" Color="200,170,100,230" ID="Cubuk5" /></Box>
+      <Label Anchor="R,T" Offset="6,98" ID="Deger1" /><Label Anchor="R,T" Offset="6,124" ID="Deger2" /><Label Anchor="R,T" Offset="6,150" ID="Deger3" /><Label Anchor="R,T" Offset="6,176" ID="Deger4" /><Label Anchor="R,T" Offset="6,202" ID="Deger5" />
+      <Image Anchor="L,T" Offset="0,232" Texture="bar900x2.dds" Size="540.1" />
+
+      <Label Anchor="L,T" Offset="6,242" Font="TwCenMT20" ID="AgBaslik" />
+      <Label Anchor="R,T" Offset="6,242" Font="TwCenMT20" ID="AgAsama" />
+      <Label Anchor="L,T" Offset="6,268" WrapWidth="528" LeadingOffset="-3" Font="TwCenMT16" ColorSet="Beige_Black" ID="AgYazi" />
+      <GridButton Anchor="L,T" Style="SmallButton" Size="264,32" Offset="0,318" ID="Dugme1"><Label Anchor="C,C" Font="TwCenMT16" ID="DugmeYazi1" /></GridButton>
+      <GridButton Anchor="L,T" Style="SmallButton" Size="264,32" Offset="276,318" ID="Dugme2"><Label Anchor="C,C" Font="TwCenMT16" ID="DugmeYazi2" /></GridButton>
+      <GridButton Anchor="L,T" Style="SmallButton" Size="264,32" Offset="0,354" ID="Dugme3"><Label Anchor="C,C" Font="TwCenMT16" ID="DugmeYazi3" /></GridButton>
+      <GridButton Anchor="L,T" Style="SmallButton" Size="264,32" Offset="276,354" ID="Dugme4"><Label Anchor="C,C" Font="TwCenMT16" ID="DugmeYazi4" /></GridButton>
+      <Label Anchor="C,T" Offset="0,392" Font="TwCenMT14" ColorSet="Beige_Black" ID="Bekleyen" />
+      <Image Anchor="L,T" Offset="0,412" Texture="bar900x2.dds" Size="540.1" />
+
+      <Label Anchor="L,T" Offset="6,420" Font="TwCenMT20" ID="OlayBaslik" />
+      <Label Anchor="L,T" Offset="6,446" WrapWidth="528" LeadingOffset="-3" Font="TwCenMT16" ColorSet="Beige_Black" ID="Olaylar" />
+    </Container>
+
+    <Container Anchor="L,T" Offset="372,50" Size="540,570" ID="SayfaEkonomi" Hidden="1">
+      <Image Anchor="L,T" Offset="0,0" Size="80,80" Texture="D26_Bayrak80.dds" ID="BayrakEko" />
+      <Label Anchor="L,T" Offset="94,2" Font="TwCenMT24" ID="AdEko" />
+      <Label Anchor="L,T" Offset="94,32" WrapWidth="440" LeadingOffset="-3" Font="TwCenMT16" ColorSet="Beige_Black" ID="AltEko" />
+      <Button Anchor="R,T" Offset="2,6" Size="68,68" ID="FonDugme" Hidden="1">
+        <Image Anchor="C,C" Size="64,64" Texture="D26_Soros64.dds" />
+        <Grid Anchor="C,C" Size="68,68" Padding="0,0" Style="Grid9Frame" />
+      </Button>
+      <Image Anchor="L,T" Offset="0,88" Texture="bar900x2.dds" Size="540.1" />
+      <Label Anchor="L,T" Offset="6,96" ID="EAd1" /><Label Anchor="R,T" Offset="262,96" ID="EDeger1" /><Label Anchor="L,T" Offset="292,98" Font="TwCenMT14" ColorSet="Beige_Black" ID="ENot1" />
+      <Label Anchor="L,T" Offset="6,119" ID="EAd2" /><Label Anchor="R,T" Offset="262,119" ID="EDeger2" /><Label Anchor="L,T" Offset="292,121" Font="TwCenMT14" ColorSet="Beige_Black" ID="ENot2" />
+      <Label Anchor="L,T" Offset="6,142" ID="EAd3" /><Label Anchor="R,T" Offset="262,142" ID="EDeger3" /><Label Anchor="L,T" Offset="292,144" Font="TwCenMT14" ColorSet="Beige_Black" ID="ENot3" />
+      <Label Anchor="L,T" Offset="6,165" ID="EAd4" /><Label Anchor="R,T" Offset="262,165" ID="EDeger4" /><Label Anchor="L,T" Offset="292,167" Font="TwCenMT14" ColorSet="Beige_Black" ID="ENot4" />
+      <Label Anchor="L,T" Offset="6,188" ID="EAd5" /><Label Anchor="R,T" Offset="262,188" ID="EDeger5" /><Label Anchor="L,T" Offset="292,190" Font="TwCenMT14" ColorSet="Beige_Black" ID="ENot5" />
+      <Label Anchor="L,T" Offset="6,211" ID="EAd6" /><Label Anchor="R,T" Offset="262,211" ID="EDeger6" /><Label Anchor="L,T" Offset="292,213" Font="TwCenMT14" ColorSet="Beige_Black" ID="ENot6" />
+      <Label Anchor="L,T" Offset="6,234" ID="EAd7" /><Label Anchor="R,T" Offset="262,234" ID="EDeger7" /><Label Anchor="L,T" Offset="292,236" Font="TwCenMT14" ColorSet="Beige_Black" ID="ENot7" />
+      <Label Anchor="L,T" Offset="6,257" ID="EAd8" /><Label Anchor="R,T" Offset="262,257" ID="EDeger8" /><Label Anchor="L,T" Offset="292,259" Font="TwCenMT14" ColorSet="Beige_Black" ID="ENot8" />
+      <Image Anchor="L,T" Offset="0,284" Texture="bar900x2.dds" Size="540.1" />
+      <Label Anchor="L,T" Offset="6,292" WrapWidth="528" LeadingOffset="-3" Font="TwCenMT16" ColorSet="Beige_Black" ID="EYorum" />
+      <Container Anchor="L,T" Offset="0,362" Size="540,208" ID="EKararlar">
+        <Label Anchor="L,T" Offset="6,8" Font="TwCenMT16" String="Policy rate" />
+        <GridButton Anchor="L,T" Style="SmallButton" Size="88,32" Offset="84,0" ID="EB1"><Label Anchor="C,C" Font="TwCenMT14" ID="EBY1" /></GridButton>
+        <GridButton Anchor="L,T" Style="SmallButton" Size="88,32" Offset="176,0" ID="EB2"><Label Anchor="C,C" Font="TwCenMT14" ID="EBY2" /></GridButton>
+        <GridButton Anchor="L,T" Style="SmallButton" Size="88,32" Offset="268,0" ID="EB3"><Label Anchor="C,C" Font="TwCenMT14" ID="EBY3" /></GridButton>
+        <GridButton Anchor="L,T" Style="SmallButton" Size="88,32" Offset="360,0" ID="EB4"><Label Anchor="C,C" Font="TwCenMT14" ID="EBY4" /></GridButton>
+        <GridButton Anchor="L,T" Style="SmallButton" Size="88,32" Offset="452,0" ID="EB5"><Label Anchor="C,C" Font="TwCenMT14" ID="EBY5" /></GridButton>
+        <Label Anchor="L,T" Offset="6,46" Font="TwCenMT16" String="Currency" />
+        <GridButton Anchor="L,T" Style="SmallButton" Size="111,32" Offset="84,38" ID="EB6"><Label Anchor="C,C" Font="TwCenMT14" ID="EBY6" /></GridButton>
+        <GridButton Anchor="L,T" Style="SmallButton" Size="111,32" Offset="199,38" ID="EB7"><Label Anchor="C,C" Font="TwCenMT14" ID="EBY7" /></GridButton>
+        <GridButton Anchor="L,T" Style="SmallButton" Size="111,32" Offset="314,38" ID="EB8"><Label Anchor="C,C" Font="TwCenMT14" ID="EBY8" /></GridButton>
+        <GridButton Anchor="L,T" Style="SmallButton" Size="111,32" Offset="429,38" ID="EB9"><Label Anchor="C,C" Font="TwCenMT14" ID="EBY9" /></GridButton>
+        <Label Anchor="L,T" Offset="6,84" Font="TwCenMT16" String="Budget" />
+        <GridButton Anchor="L,T" Style="SmallButton" Size="111,32" Offset="84,76" ID="EB10"><Label Anchor="C,C" Font="TwCenMT14" ID="EBY10" /></GridButton>
+        <GridButton Anchor="L,T" Style="SmallButton" Size="111,32" Offset="199,76" ID="EB11"><Label Anchor="C,C" Font="TwCenMT14" ID="EBY11" /></GridButton>
+        <GridButton Anchor="L,T" Style="SmallButton" Size="111,32" Offset="314,76" ID="EB12"><Label Anchor="C,C" Font="TwCenMT14" ID="EBY12" /></GridButton>
+        <GridButton Anchor="L,T" Style="SmallButton" Size="111,32" Offset="429,76" ID="EB13"><Label Anchor="C,C" Font="TwCenMT14" ID="EBY13" /></GridButton>
+        <Label Anchor="L,T" Offset="6,122" Font="TwCenMT16" String="Debt" />
+        <GridButton Anchor="L,T" Style="SmallButton" Size="111,32" Offset="84,114" ID="EB15"><Label Anchor="C,C" Font="TwCenMT14" ID="EBY15" /></GridButton>
+        <GridButton Anchor="L,T" Style="SmallButton" Size="111,32" Offset="199,114" ID="EB16"><Label Anchor="C,C" Font="TwCenMT14" ID="EBY16" /></GridButton>
+        <GridButton Anchor="L,T" Style="SmallButton" Size="111,32" Offset="314,114" ID="EB39"><Label Anchor="C,C" Font="TwCenMT14" ID="EBY39" /></GridButton>
+        <GridButton Anchor="L,T" Style="SmallButton" Size="111,32" Offset="429,114" ID="EB14"><Label Anchor="C,C" Font="TwCenMT14" ID="EBY14" /></GridButton>
+        <Label Anchor="C,T" Offset="0,160" Font="TwCenMT14" ColorSet="Beige_Black" ID="EBekleyen" />
+      </Container>
+    </Container>
+
+    <Container Anchor="L,T" Offset="372,50" Size="540,570" ID="SayfaTicaret" Hidden="1">
+      <Image Anchor="L,T" Offset="0,0" Size="80,80" Texture="D26_Bayrak80.dds" ID="BayrakTic" />
+      <Label Anchor="L,T" Offset="94,2" Font="TwCenMT24" ID="AdTic" />
+      <Label Anchor="L,T" Offset="94,32" WrapWidth="440" LeadingOffset="-3" Font="TwCenMT16" ColorSet="Beige_Black" ID="AltTic" />
+      <Image Anchor="L,T" Offset="0,88" Texture="bar900x2.dds" Size="540.1" />
+      <Label Anchor="L,T" Offset="6,96" Font="TwCenMT16" ColorSet="Beige_Black" ID="Bogazlar" />
+      <Image Anchor="L,T" Offset="0,120" Texture="bar900x2.dds" Size="540.1" />
+      <ScrollPanel Anchor="L,T" Offset="0,126" Size="522,356" Vertical="1" ID="AkisKaydirma">
+        <ScrollBar Style="VertSlider" Length="320" Offset="0.18" Anchor="R,T" AnchorSide="O,I" />
+        <UpButton Offset="0.0" Style="ScrollBarUp" Anchor="R,T" AnchorSide="O,I" />
+        <DownButton Offset="0.1" Style="ScrollBarDown" Anchor="R,B" AnchorSide="O,I" />
+        <Stack Anchor="L,T" StackGrowth="Bottom" Padding="0" ID="AkisYigini" />
+      </ScrollPanel>
+      <Image Anchor="L,T" Offset="0,486" Texture="bar900x2.dds" Size="540.1" />
+      <Label Anchor="C,T" Offset="0,494" Font="TwCenMT14" ColorSet="Beige_Black" ID="TBekleyen" />
+      <GridButton Anchor="L,T" Style="SmallButton" Size="264,32" Offset="0,518" ID="HaritaDugme"><Label Anchor="C,C" Font="TwCenMT16" ID="HaritaYazi" /></GridButton>
+      <GridButton Anchor="L,T" Style="SmallButton" Size="264,32" Offset="276,518" ID="AmbargoDugme"><Label Anchor="C,C" Font="TwCenMT16" ID="AmbargoYazi" /></GridButton>
+    </Container>
+
+    <Container Anchor="L,T" Offset="372,50" Size="540,582" ID="SayfaProgram" Hidden="1">
+      <Image Anchor="L,T" Offset="0,0" Size="80,80" Texture="D26_Bayrak80.dds" ID="BayrakProg" />
+      <Label Anchor="L,T" Offset="94,2" Font="TwCenMT24" ID="AdProg" />
+      <Label Anchor="L,T" Offset="94,32" WrapWidth="440" LeadingOffset="-3" Font="TwCenMT16" ColorSet="Beige_Black" ID="AltProg" />
+      <Image Anchor="L,T" Offset="0,88" Texture="bar900x2.dds" Size="540.1" />
+      <Label Anchor="L,T" Offset="6,96" Font="TwCenMT20" String="F-35 program" />
+      <Label Anchor="R,T" Offset="6,96" Font="TwCenMT20" ID="F35Durum" />
+      <Label Anchor="L,T" Offset="6,122" WrapWidth="528" LeadingOffset="-3" Font="TwCenMT16" ColorSet="Beige_Black" ID="F35Yazi" />
+      <Label Anchor="L,T" Offset="6,170" ID="PAd1" />
+      <Box Anchor="L,T" Offset="170,174" Size="284,12" Color="0,0,0,160"><Box Anchor="L,C" Offset="2,0" Size="280,8" Color="200,170,100,230" ID="PCubuk1" /></Box>
+      <Label Anchor="R,T" Offset="6,170" ID="PDeger1" />
+      <GridButton Anchor="L,T" Style="SmallButton" Size="264,32" Offset="0,196" ID="F35Dugme1"><Label Anchor="C,C" Font="TwCenMT16" ID="F35DugmeYazi1" /></GridButton>
+      <GridButton Anchor="L,T" Style="SmallButton" Size="264,32" Offset="276,196" ID="F35Dugme2"><Label Anchor="C,C" Font="TwCenMT16" ID="F35DugmeYazi2" /></GridButton>
+      <Image Anchor="L,T" Offset="0,236" Texture="bar900x2.dds" Size="540.1" />
+      <Label Anchor="L,T" Offset="6,244" Font="TwCenMT20" String="KAAN" />
+      <Label Anchor="R,T" Offset="6,244" Font="TwCenMT20" ID="KaanDurum" />
+      <Label Anchor="L,T" Offset="6,270" WrapWidth="528" LeadingOffset="-3" Font="TwCenMT16" ColorSet="Beige_Black" ID="KaanYazi" />
+      <Image Anchor="L,T" Offset="0,312" Texture="bar900x2.dds" Size="540.1" />
+      <Label Anchor="L,T" Offset="6,320" Font="TwCenMT20" String="Turan" />
+      <Label Anchor="R,T" Offset="6,320" Font="TwCenMT20" ID="TuranDurum" />
+      <Label Anchor="L,T" Offset="6,346" WrapWidth="528" LeadingOffset="-3" Font="TwCenMT16" ColorSet="Beige_Black" ID="TuranYazi" />
+      <Label Anchor="L,T" Offset="6,406" ID="PAd2" />
+      <Box Anchor="L,T" Offset="170,410" Size="284,12" Color="0,0,0,160"><Box Anchor="L,C" Offset="2,0" Size="280,8" Color="200,170,100,230" ID="PCubuk2" /></Box>
+      <Label Anchor="R,T" Offset="6,406" ID="PDeger2" />
+      <Label Anchor="L,T" Offset="6,430" ID="PAd3" />
+      <Box Anchor="L,T" Offset="170,434" Size="284,12" Color="0,0,0,160"><Box Anchor="L,C" Offset="2,0" Size="280,8" Color="200,170,100,230" ID="PCubuk3" /></Box>
+      <Label Anchor="R,T" Offset="6,430" ID="PDeger3" />
+      <Label Anchor="L,T" Offset="6,454" ID="PAd4" />
+      <Box Anchor="L,T" Offset="170,458" Size="284,12" Color="0,0,0,160"><Box Anchor="L,C" Offset="2,0" Size="280,8" Color="200,170,100,230" ID="PCubuk4" /></Box>
+      <Label Anchor="R,T" Offset="6,454" ID="PDeger4" />
+      <Label Anchor="L,T" Offset="6,478" ID="PAd5" />
+      <Box Anchor="L,T" Offset="170,482" Size="284,12" Color="0,0,0,160"><Box Anchor="L,C" Offset="2,0" Size="280,8" Color="200,170,100,230" ID="PCubuk5" /></Box>
+      <Label Anchor="R,T" Offset="6,478" ID="PDeger5" />
+      <GridButton Anchor="L,T" Style="SmallButton" Size="264,32" Offset="0,508" ID="TuranDugme"><Label Anchor="C,C" Font="TwCenMT16" ID="TuranDugmeYazi" /></GridButton>
+      <Label Anchor="L,T" Offset="280,508" WrapWidth="256" LeadingOffset="-3" Font="TwCenMT14" ColorSet="Beige_Black" ID="PBekleyen" />
+    </Container>
+
+    <Container Anchor="L,T" Offset="372,50" Size="540,582" ID="SayfaGelecek" Hidden="1">
+      <Image Anchor="L,T" Offset="0,0" Size="80,80" Texture="D26_Bayrak80.dds" ID="BayrakGel" />
+      <Label Anchor="L,T" Offset="94,2" Font="TwCenMT24" ID="AdGel" />
+      <Label Anchor="L,T" Offset="94,32" WrapWidth="440" LeadingOffset="-3" Font="TwCenMT16" ColorSet="Beige_Black" ID="AltGel" />
+      <Image Anchor="L,T" Offset="0,88" Texture="bar900x2.dds" Size="540.1" />
+      <Box Anchor="L,T" Offset="0,96" Size="264,48" Color="0,0,0,0" ID="GKutu1">
+        <Image Anchor="L,C" Offset="2,0" Size="45,45" Texture="D26_Gelecek45.dds" ID="GSimge1" />
+        <Label Anchor="L,T" Offset="54,4" Font="TwCenMT16" ID="GAd1" />
+        <Label Anchor="L,T" Offset="54,25" Font="TwCenMT14" ColorSet="Beige_Black" ID="GDurum1" />
+      </Box>
+      <Box Anchor="L,T" Offset="272,96" Size="264,48" Color="0,0,0,0" ID="GKutu2">
+        <Image Anchor="L,C" Offset="2,0" Size="45,45" Texture="D26_Gelecek45.dds" ID="GSimge2" />
+        <Label Anchor="L,T" Offset="54,4" Font="TwCenMT16" ID="GAd2" />
+        <Label Anchor="L,T" Offset="54,25" Font="TwCenMT14" ColorSet="Beige_Black" ID="GDurum2" />
+      </Box>
+      <Box Anchor="L,T" Offset="0,148" Size="264,48" Color="0,0,0,0" ID="GKutu3">
+        <Image Anchor="L,C" Offset="2,0" Size="45,45" Texture="D26_Gelecek45.dds" ID="GSimge3" />
+        <Label Anchor="L,T" Offset="54,4" Font="TwCenMT16" ID="GAd3" />
+        <Label Anchor="L,T" Offset="54,25" Font="TwCenMT14" ColorSet="Beige_Black" ID="GDurum3" />
+      </Box>
+      <Box Anchor="L,T" Offset="272,148" Size="264,48" Color="0,0,0,0" ID="GKutu4">
+        <Image Anchor="L,C" Offset="2,0" Size="45,45" Texture="D26_Gelecek45.dds" ID="GSimge4" />
+        <Label Anchor="L,T" Offset="54,4" Font="TwCenMT16" ID="GAd4" />
+        <Label Anchor="L,T" Offset="54,25" Font="TwCenMT14" ColorSet="Beige_Black" ID="GDurum4" />
+      </Box>
+      <Box Anchor="L,T" Offset="0,200" Size="264,48" Color="0,0,0,0" ID="GKutu5">
+        <Image Anchor="L,C" Offset="2,0" Size="45,45" Texture="D26_Gelecek45.dds" ID="GSimge5" />
+        <Label Anchor="L,T" Offset="54,4" Font="TwCenMT16" ID="GAd5" />
+        <Label Anchor="L,T" Offset="54,25" Font="TwCenMT14" ColorSet="Beige_Black" ID="GDurum5" />
+      </Box>
+      <Box Anchor="L,T" Offset="272,200" Size="264,48" Color="0,0,0,0" ID="GKutu6">
+        <Image Anchor="L,C" Offset="2,0" Size="45,45" Texture="D26_Gelecek45.dds" ID="GSimge6" />
+        <Label Anchor="L,T" Offset="54,4" Font="TwCenMT16" ID="GAd6" />
+        <Label Anchor="L,T" Offset="54,25" Font="TwCenMT14" ColorSet="Beige_Black" ID="GDurum6" />
+      </Box>
+      <Box Anchor="L,T" Offset="0,252" Size="264,48" Color="0,0,0,0" ID="GKutu7">
+        <Image Anchor="L,C" Offset="2,0" Size="45,45" Texture="D26_Gelecek45.dds" ID="GSimge7" />
+        <Label Anchor="L,T" Offset="54,4" Font="TwCenMT16" ID="GAd7" />
+        <Label Anchor="L,T" Offset="54,25" Font="TwCenMT14" ColorSet="Beige_Black" ID="GDurum7" />
+      </Box>
+      <Box Anchor="L,T" Offset="272,252" Size="264,48" Color="0,0,0,0" ID="GKutu8">
+        <Image Anchor="L,C" Offset="2,0" Size="45,45" Texture="D26_Gelecek45.dds" ID="GSimge8" />
+        <Label Anchor="L,T" Offset="54,4" Font="TwCenMT16" ID="GAd8" />
+        <Label Anchor="L,T" Offset="54,25" Font="TwCenMT14" ColorSet="Beige_Black" ID="GDurum8" />
+      </Box>
+      <Box Anchor="L,T" Offset="0,304" Size="264,48" Color="0,0,0,0" ID="GKutu9">
+        <Image Anchor="L,C" Offset="2,0" Size="45,45" Texture="D26_Gelecek45.dds" ID="GSimge9" />
+        <Label Anchor="L,T" Offset="54,4" Font="TwCenMT16" ID="GAd9" />
+        <Label Anchor="L,T" Offset="54,25" Font="TwCenMT14" ColorSet="Beige_Black" ID="GDurum9" />
+      </Box>
+      <Box Anchor="L,T" Offset="272,304" Size="264,48" Color="0,0,0,0" ID="GKutu10">
+        <Image Anchor="L,C" Offset="2,0" Size="45,45" Texture="D26_Gelecek45.dds" ID="GSimge10" />
+        <Label Anchor="L,T" Offset="54,4" Font="TwCenMT16" ID="GAd10" />
+        <Label Anchor="L,T" Offset="54,25" Font="TwCenMT14" ColorSet="Beige_Black" ID="GDurum10" />
+      </Box>
+      <Box Anchor="L,T" Offset="0,356" Size="264,48" Color="0,0,0,0" ID="GKutu11">
+        <Image Anchor="L,C" Offset="2,0" Size="45,45" Texture="D26_Gelecek45.dds" ID="GSimge11" />
+        <Label Anchor="L,T" Offset="54,4" Font="TwCenMT16" ID="GAd11" />
+        <Label Anchor="L,T" Offset="54,25" Font="TwCenMT14" ColorSet="Beige_Black" ID="GDurum11" />
+      </Box>
+      <Box Anchor="L,T" Offset="272,356" Size="264,48" Color="0,0,0,0" ID="GKutu12">
+        <Image Anchor="L,C" Offset="2,0" Size="45,45" Texture="D26_Gelecek45.dds" ID="GSimge12" />
+        <Label Anchor="L,T" Offset="54,4" Font="TwCenMT16" ID="GAd12" />
+        <Label Anchor="L,T" Offset="54,25" Font="TwCenMT14" ColorSet="Beige_Black" ID="GDurum12" />
+      </Box>
+      <Image Anchor="L,T" Offset="0,412" Texture="bar900x2.dds" Size="540.1" />
+      <Label Anchor="L,T" Offset="6,422" ID="GEtiket1" />
+      <Box Anchor="L,T" Offset="170,426" Size="284,12" Color="0,0,0,160"><Box Anchor="L,C" Offset="2,0" Size="280,8" Color="200,170,100,230" ID="GCubuk1" /></Box>
+      <Label Anchor="R,T" Offset="6,422" ID="GDeger1" />
+      <Label Anchor="L,T" Offset="6,448" ID="GEtiket2" />
+      <Box Anchor="L,T" Offset="170,452" Size="284,12" Color="0,0,0,160"><Box Anchor="L,C" Offset="2,0" Size="280,8" Color="200,170,100,230" ID="GCubuk2" /></Box>
+      <Label Anchor="R,T" Offset="6,448" ID="GDeger2" />
+      <Label Anchor="L,T" Offset="6,474" ID="GEtiket3" />
+      <Box Anchor="L,T" Offset="170,478" Size="284,12" Color="0,0,0,160"><Box Anchor="L,C" Offset="2,0" Size="280,8" Color="200,170,100,230" ID="GCubuk3" /></Box>
+      <Label Anchor="R,T" Offset="6,474" ID="GDeger3" />
+      <Image Anchor="L,T" Offset="0,502" Texture="bar900x2.dds" Size="540.1" />
+      <Label Anchor="L,T" Offset="6,510" WrapWidth="528" LeadingOffset="-3" Font="TwCenMT16" ColorSet="Beige_Black" ID="GYorum" />
+    </Container>
+
+    <!-- Nukleer, Bloklar ve Guc: uc sayfa ayni kalibi kullanir -->
+    <Container Anchor="L,T" Offset="372,50" Size="540,582" ID="SayfaGenel" Hidden="1">
+      <Image Anchor="L,T" Offset="0,0" Size="80,80" Texture="D26_Bayrak80.dds" ID="BayrakGen" />
+      <Label Anchor="L,T" Offset="94,2" Font="TwCenMT24" ID="AdGen" />
+      <Label Anchor="L,T" Offset="94,32" WrapWidth="440" LeadingOffset="-3" Font="TwCenMT16" ColorSet="Beige_Black" ID="AltGen" />
+      <Image Anchor="L,T" Offset="0,88" Texture="bar900x2.dds" Size="540.1" />
+      <GridButton Anchor="L,T" Style="SmallButton" Size="130,30" Offset="0,94" ID="GenAlt1"><Label Anchor="C,C" Font="TwCenMT16" ID="GenAltYazi1" /></GridButton>
+      <GridButton Anchor="L,T" Style="SmallButton" Size="130,30" Offset="136,94" ID="GenAlt2"><Label Anchor="C,C" Font="TwCenMT16" ID="GenAltYazi2" /></GridButton>
+      <GridButton Anchor="L,T" Style="SmallButton" Size="130,30" Offset="272,94" ID="GenAlt3"><Label Anchor="C,C" Font="TwCenMT16" ID="GenAltYazi3" /></GridButton>
+      <GridButton Anchor="L,T" Style="SmallButton" Size="130,30" Offset="408,94" ID="GenAlt4"><Label Anchor="C,C" Font="TwCenMT16" ID="GenAltYazi4" /></GridButton>
+      <Container Anchor="L,T" Offset="0,128" Size="540,454" ID="GenIcerik">
+        <Label Anchor="L,T" Offset="6,2" Font="TwCenMT20" ID="GenBaslik" /><Label Anchor="R,T" Offset="6,4" Font="TwCenMT18" ID="GenDurum" />
+        <Label Anchor="L,T" Offset="6,26" WrapWidth="528" LeadingOffset="-3" Font="TwCenMT16" ColorSet="Beige_Black" ID="GenYazi" />
+        <Button Anchor="L,T" Size="540,22" Offset="0,66" Color="255,255,255,0" ID="GenSatir1">
+          <Grid Size="540,24" Offset="0,-1" Padding="0,0" Style="Grid9FrameTurnsHL" ID="GenSec1" Hidden="1" />
+          <Label Anchor="L,C" Offset="6,0" Font="TwCenMT16" ID="GenAd1" />
+          <Box Anchor="L,C" Offset="222,0" Size="184,12" Color="0,0,0,160" ID="GenKutu1"><Box Anchor="L,C" Offset="2,0" Size="180,8" Color="200,170,100,230" ID="GenCubuk1" /></Box>
+          <Label Anchor="R,C" Offset="6,0" Font="TwCenMT16" ID="GenDeger1" />
+        </Button>
+        <Button Anchor="L,T" Size="540,22" Offset="0,88" Color="255,255,255,0" ID="GenSatir2">
+          <Grid Size="540,24" Offset="0,-1" Padding="0,0" Style="Grid9FrameTurnsHL" ID="GenSec2" Hidden="1" />
+          <Label Anchor="L,C" Offset="6,0" Font="TwCenMT16" ID="GenAd2" />
+          <Box Anchor="L,C" Offset="222,0" Size="184,12" Color="0,0,0,160" ID="GenKutu2"><Box Anchor="L,C" Offset="2,0" Size="180,8" Color="200,170,100,230" ID="GenCubuk2" /></Box>
+          <Label Anchor="R,C" Offset="6,0" Font="TwCenMT16" ID="GenDeger2" />
+        </Button>
+        <Button Anchor="L,T" Size="540,22" Offset="0,110" Color="255,255,255,0" ID="GenSatir3">
+          <Grid Size="540,24" Offset="0,-1" Padding="0,0" Style="Grid9FrameTurnsHL" ID="GenSec3" Hidden="1" />
+          <Label Anchor="L,C" Offset="6,0" Font="TwCenMT16" ID="GenAd3" />
+          <Box Anchor="L,C" Offset="222,0" Size="184,12" Color="0,0,0,160" ID="GenKutu3"><Box Anchor="L,C" Offset="2,0" Size="180,8" Color="200,170,100,230" ID="GenCubuk3" /></Box>
+          <Label Anchor="R,C" Offset="6,0" Font="TwCenMT16" ID="GenDeger3" />
+        </Button>
+        <Button Anchor="L,T" Size="540,22" Offset="0,132" Color="255,255,255,0" ID="GenSatir4">
+          <Grid Size="540,24" Offset="0,-1" Padding="0,0" Style="Grid9FrameTurnsHL" ID="GenSec4" Hidden="1" />
+          <Label Anchor="L,C" Offset="6,0" Font="TwCenMT16" ID="GenAd4" />
+          <Box Anchor="L,C" Offset="222,0" Size="184,12" Color="0,0,0,160" ID="GenKutu4"><Box Anchor="L,C" Offset="2,0" Size="180,8" Color="200,170,100,230" ID="GenCubuk4" /></Box>
+          <Label Anchor="R,C" Offset="6,0" Font="TwCenMT16" ID="GenDeger4" />
+        </Button>
+        <Button Anchor="L,T" Size="540,22" Offset="0,154" Color="255,255,255,0" ID="GenSatir5">
+          <Grid Size="540,24" Offset="0,-1" Padding="0,0" Style="Grid9FrameTurnsHL" ID="GenSec5" Hidden="1" />
+          <Label Anchor="L,C" Offset="6,0" Font="TwCenMT16" ID="GenAd5" />
+          <Box Anchor="L,C" Offset="222,0" Size="184,12" Color="0,0,0,160" ID="GenKutu5"><Box Anchor="L,C" Offset="2,0" Size="180,8" Color="200,170,100,230" ID="GenCubuk5" /></Box>
+          <Label Anchor="R,C" Offset="6,0" Font="TwCenMT16" ID="GenDeger5" />
+        </Button>
+        <Button Anchor="L,T" Size="540,22" Offset="0,176" Color="255,255,255,0" ID="GenSatir6">
+          <Grid Size="540,24" Offset="0,-1" Padding="0,0" Style="Grid9FrameTurnsHL" ID="GenSec6" Hidden="1" />
+          <Label Anchor="L,C" Offset="6,0" Font="TwCenMT16" ID="GenAd6" />
+          <Box Anchor="L,C" Offset="222,0" Size="184,12" Color="0,0,0,160" ID="GenKutu6"><Box Anchor="L,C" Offset="2,0" Size="180,8" Color="200,170,100,230" ID="GenCubuk6" /></Box>
+          <Label Anchor="R,C" Offset="6,0" Font="TwCenMT16" ID="GenDeger6" />
+        </Button>
+        <Button Anchor="L,T" Size="540,22" Offset="0,198" Color="255,255,255,0" ID="GenSatir7">
+          <Grid Size="540,24" Offset="0,-1" Padding="0,0" Style="Grid9FrameTurnsHL" ID="GenSec7" Hidden="1" />
+          <Label Anchor="L,C" Offset="6,0" Font="TwCenMT16" ID="GenAd7" />
+          <Box Anchor="L,C" Offset="222,0" Size="184,12" Color="0,0,0,160" ID="GenKutu7"><Box Anchor="L,C" Offset="2,0" Size="180,8" Color="200,170,100,230" ID="GenCubuk7" /></Box>
+          <Label Anchor="R,C" Offset="6,0" Font="TwCenMT16" ID="GenDeger7" />
+        </Button>
+        <Button Anchor="L,T" Size="540,22" Offset="0,220" Color="255,255,255,0" ID="GenSatir8">
+          <Grid Size="540,24" Offset="0,-1" Padding="0,0" Style="Grid9FrameTurnsHL" ID="GenSec8" Hidden="1" />
+          <Label Anchor="L,C" Offset="6,0" Font="TwCenMT16" ID="GenAd8" />
+          <Box Anchor="L,C" Offset="222,0" Size="184,12" Color="0,0,0,160" ID="GenKutu8"><Box Anchor="L,C" Offset="2,0" Size="180,8" Color="200,170,100,230" ID="GenCubuk8" /></Box>
+          <Label Anchor="R,C" Offset="6,0" Font="TwCenMT16" ID="GenDeger8" />
+        </Button>
+        <Image Anchor="L,T" Offset="0,246" Texture="bar900x2.dds" Size="540.1" />
+        <Label Anchor="L,T" Offset="6,252" Font="TwCenMT18" ID="GenBaslik2" /><Label Anchor="R,T" Offset="6,254" Font="TwCenMT16" ID="GenDurum2" />
+        <Label Anchor="L,T" Offset="6,275" WrapWidth="528" LeadingOffset="-3" Font="TwCenMT16" ColorSet="Beige_Black" ID="GenYazi2" />
+        <GridButton Anchor="L,T" Style="SmallButton" Size="264,32" Offset="0,334" ID="GenDugme1"><Label Anchor="C,C" Font="TwCenMT16" ID="GenDugmeYazi1" /></GridButton>
+        <GridButton Anchor="L,T" Style="SmallButton" Size="264,32" Offset="276,334" ID="GenDugme2"><Label Anchor="C,C" Font="TwCenMT16" ID="GenDugmeYazi2" /></GridButton>
+        <GridButton Anchor="L,T" Style="SmallButton" Size="264,32" Offset="0,368" ID="GenDugme3"><Label Anchor="C,C" Font="TwCenMT16" ID="GenDugmeYazi3" /></GridButton>
+        <GridButton Anchor="L,T" Style="SmallButton" Size="264,32" Offset="276,368" ID="GenDugme4"><Label Anchor="C,C" Font="TwCenMT16" ID="GenDugmeYazi4" /></GridButton>
+        <GridButton Anchor="L,T" Style="SmallButton" Size="264,32" Offset="0,402" ID="GenDugme5"><Label Anchor="C,C" Font="TwCenMT16" ID="GenDugmeYazi5" /></GridButton>
+        <GridButton Anchor="L,T" Style="SmallButton" Size="264,32" Offset="276,402" ID="GenDugme6"><Label Anchor="C,C" Font="TwCenMT16" ID="GenDugmeYazi6" /></GridButton>
+        <Label Anchor="C,T" Offset="0,438" Font="TwCenMT14" ColorSet="Beige_Black" ID="GenBekleyen" />
+      </Container>
+    </Container>
+
+    <Box Anchor="C,B" Offset="0,84" Size="880,1" Color="255,255,200,120" />
+    <GridButton Anchor="L,B" Style="SmallButton" Size="150,32" Offset="34,42" ID="KapatDugme"><Label Anchor="C,C" String="TXT_KEY_CLOSE" Font="TwCenMT18" /></GridButton>
+    <Label Anchor="L,B" Offset="200,50" Font="TwCenMT14" ColorSet="Beige_Black" ID="UyumKodu" />
+    <GridButton Anchor="L,B" Style="SmallButton" Size="59,32" Offset="372,42" ID="Sekme1"><Label Anchor="C,C" Font="TwCenMT14" ID="SekmeYazi1" /></GridButton>
+    <GridButton Anchor="L,B" Style="SmallButton" Size="59,32" Offset="432,42" ID="Sekme2"><Label Anchor="C,C" Font="TwCenMT14" ID="SekmeYazi2" /></GridButton>
+    <GridButton Anchor="L,B" Style="SmallButton" Size="59,32" Offset="492,42" ID="Sekme3"><Label Anchor="C,C" Font="TwCenMT14" ID="SekmeYazi3" /></GridButton>
+    <GridButton Anchor="L,B" Style="SmallButton" Size="66,32" Offset="552,42" ID="Sekme4"><Label Anchor="C,C" Font="TwCenMT14" ID="SekmeYazi4" /></GridButton>
+    <GridButton Anchor="L,B" Style="SmallButton" Size="59,32" Offset="619,42" ID="Sekme5"><Label Anchor="C,C" Font="TwCenMT14" ID="SekmeYazi5" /></GridButton>
+    <GridButton Anchor="L,B" Style="SmallButton" Size="59,32" Offset="679,42" ID="Sekme6"><Label Anchor="C,C" Font="TwCenMT14" ID="SekmeYazi6" /></GridButton>
+    <GridButton Anchor="L,B" Style="SmallButton" Size="52,32" Offset="739,42" ID="Sekme7"><Label Anchor="C,C" Font="TwCenMT14" ID="SekmeYazi7" /></GridButton>
+    <GridButton Anchor="L,B" Style="SmallButton" Size="59,32" Offset="792,42" ID="Sekme8"><Label Anchor="C,C" Font="TwCenMT14" ID="SekmeYazi8" /></GridButton>
+    <GridButton Anchor="L,B" Style="SmallButton" Size="59,32" Offset="852,42" ID="Sekme9"><Label Anchor="C,C" Font="TwCenMT14" ID="SekmeYazi9" /></GridButton>
+  </Grid>
+
+  <!-- Onay kutusu: ChooseIdeologyPopup ornegi -->
+  <Box Color="Black.200" Size="Full.Full" ID="Onay" Hidden="1" ConsumeMouse="1">
+    <Grid Size="500,310" Anchor="C,C" Offset="0,0" Padding="0,20" Style="Grid9DetailFive140">
+      <Box Style="MenuLeftSideTreatment"/>
+      <Box Style="MenuRightSideTreatment"/>
+      <Image Anchor="C,T" AnchorSide="I.O" Offset="0,-14" Size="256,64" Texture="Top512IconTrim.dds">
+        <Image Anchor="C,C" Offset="0,-6" Size="80,80" Texture="NotificationFrameBase.dds">
+          <AlphaAnim Anchor="C,C" Offset="0,0" Size="80,80" Texture="assets\UI\Art\Notification\NotificationGenericGlow.dds" Pause="0" Cycle="Bounce" Speed="1" AlphaStart="1" AlphaEnd=".5"/>
+        </Image>
+      </Image>
+      <Label Anchor="C,T" ID="OnayYazi" Offset="0,64" WrapWidth="430" Font="TwCenMT20" ColorSet="Beige_Black_Alpha" FontStyle="Shadow"/>
+      <Stack Anchor="C,B" Offset="0,50" Padding="6" StackGrowth="Bottom">
+        <GridButton Style="BaseButton" ID="OnayEvet" Size="400,42" Anchor="C,T" Offset="0,0">
+          <Label Anchor="C,C" Offset="0,0" String="TXT_KEY_YES_BUTTON" ColorSet="Beige_Black" Font="TwCenMT24" FontStyle="Shadow"/>
+        </GridButton>
+        <GridButton Style="BaseButton" ID="OnayHayir" Size="400,42" Anchor="C,T" Offset="0,0">
+          <Label Anchor="C,C" Offset="0,0" String="TXT_KEY_NO_BUTTON" ColorSet="Beige_Black" Font="TwCenMT24" FontStyle="Shadow"/>
+        </GridButton>
+      </Stack>
+    </Grid>
+  </Box>
+  <!-- Fonun penceresi: GreatWorkPopup ornegi (solda tablo, altinda ad levhasi), sagda sartlar cizelgesi -->
+  <Box Color="Black.200" Size="Full.Full" ID="Fon" Hidden="1" ConsumeMouse="1">
+    <Grid Size="836,500" Anchor="C,C" Offset="0,10" Padding="0,0" Style="Grid9DetailFive140">
+      <Box Style="MenuLeftSideTreatment"/><Box Style="MenuRightSideTreatment"/><Box Style="MenuTopTreatment"/><Box Style="MenuBottomTreatment"/>
+      <Label Style="MenuTitleCaption" ID="FonBaslik"/>
+      <Image Anchor="L,T" Offset="32,62" Size="376,320" Texture="D26_Soros.dds" />
+      <Grid Anchor="L,T" Offset="30,60" Size="380,324" Padding="0,0" Style="Grid9Frame" />
+      <GridButton Anchor="L,T" Offset="110,362" Size="220,42" Style="SmallButton" ID="FonLevha"><Label Anchor="C,C" Offset="0,-3" Font="TwCenMT18" FontStyle="Shadow" ColorSet="Beige_Black_Alpha" String="George Soros" /></GridButton>
+      <Label Anchor="L,T" Offset="428,60" WrapWidth="380" LeadingOffset="-3" Font="TwCenMT16" ID="FonYazi" />
+      <Label Anchor="L,T" Offset="428,158" Font="TwCenMT18" ID="FonAra" />
+      <Image Anchor="R,T" Offset="28,180" Texture="bar900x2.dds" Size="380.1" />
+      <Label Anchor="L,T" Offset="428,186" Font="TwCenMT16" ID="FAd1" /><Label Anchor="R,T" Offset="28,186" Font="TwCenMT16" ColorSet="Beige_Black" ID="FDeger1" />
+      <Image Anchor="R,T" Offset="28,208" Texture="bar900x2.dds" Size="380.1" ID="FCizgi1" />
+      <Label Anchor="L,T" Offset="428,212" Font="TwCenMT16" ID="FAd2" /><Label Anchor="R,T" Offset="28,212" Font="TwCenMT16" ColorSet="Beige_Black" ID="FDeger2" />
+      <Image Anchor="R,T" Offset="28,234" Texture="bar900x2.dds" Size="380.1" ID="FCizgi2" />
+      <Label Anchor="L,T" Offset="428,238" Font="TwCenMT16" ID="FAd3" /><Label Anchor="R,T" Offset="28,238" Font="TwCenMT16" ColorSet="Beige_Black" ID="FDeger3" />
+      <Image Anchor="R,T" Offset="28,260" Texture="bar900x2.dds" Size="380.1" ID="FCizgi3" />
+      <Label Anchor="L,T" Offset="428,264" Font="TwCenMT16" ID="FAd4" /><Label Anchor="R,T" Offset="28,264" Font="TwCenMT16" ColorSet="Beige_Black" ID="FDeger4" />
+      <Image Anchor="R,T" Offset="28,286" Texture="bar900x2.dds" Size="380.1" ID="FCizgi4" />
+      <Label Anchor="L,T" Offset="428,290" Font="TwCenMT16" ID="FAd5" /><Label Anchor="R,T" Offset="28,290" Font="TwCenMT16" ColorSet="Beige_Black" ID="FDeger5" />
+      <Image Anchor="R,T" Offset="28,312" Texture="bar900x2.dds" Size="380.1" ID="FCizgi5" />
+      <Label Anchor="L,T" Offset="428,316" Font="TwCenMT16" ID="FAd6" /><Label Anchor="R,T" Offset="28,316" Font="TwCenMT16" ColorSet="Beige_Black" ID="FDeger6" />
+      <Image Anchor="R,T" Offset="28,338" Texture="bar900x2.dds" Size="380.1" ID="FCizgi6" />
+      <Label Anchor="L,T" Offset="428,350" WrapWidth="380" LeadingOffset="-3" Font="TwCenMT14" ColorSet="Beige_Black" ID="FonNot" />
+      <Stack Anchor="C,B" Offset="0,48" Padding="8" StackGrowth="Right" ID="FonDugmeler">
+        <GridButton Style="BaseButton" ID="FonKabul" Size="220,40" Anchor="L,C"><Label Anchor="C,C" String="Accept the terms" ColorSet="Beige_Black" Font="TwCenMT20" FontStyle="Shadow"/></GridButton>
+        <GridButton Style="BaseButton" ID="FonRed" Size="220,40" Anchor="L,C"><Label Anchor="C,C" String="Refuse" ColorSet="Beige_Black" Font="TwCenMT20" FontStyle="Shadow"/></GridButton>
+        <GridButton Style="BaseButton" ID="FonBoz" Size="220,40" Anchor="L,C"><Label Anchor="C,C" String="Break the agreement" ColorSet="Beige_Black" Font="TwCenMT20" FontStyle="Shadow"/></GridButton>
+        <GridButton Style="BaseButton" ID="FonKapat" Size="220,40" Anchor="L,C"><Label Anchor="C,C" String="TXT_KEY_CLOSE" ColorSet="Beige_Black" Font="TwCenMT20" FontStyle="Shadow"/></GridButton>
+      </Stack>
+    </Grid>
+  </Box>
+</Context>
